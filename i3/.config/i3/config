@@ -28,6 +28,10 @@ set $refresh_i3status killall -SIGUSR1 i3status
 # WALLPAPER
 exec --no-startup-id feh --bg-fill ~/dotfiles/wallpaper/wallpaper.jpg
 
+# MOUSE SENSITIVITY
+exec --no-startup-id xinput --set-prop 10 "libinput Accel Speed" -0.6
+exec --no-startup-id xinput --set-prop 10 "libinput Accel Profile Enabled" 0 1 0
+
 # ================================== SHORTCUTS=====================================================
 
 # TERMINAL
